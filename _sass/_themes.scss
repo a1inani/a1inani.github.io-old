@@ -72,6 +72,11 @@
     width: v.$back-to-top-width;
     z-index: v.$back-to-top-z-index;
   }
+
+  // Keep the button above the fixed footer instead of tucked behind it.
+  body:has(footer.fixed-bottom) #back-to-top {
+    bottom: calc(v.$back-to-top-bottom + 40px);
+  }
 }
 
 html[data-theme="dark"] {
