@@ -152,6 +152,13 @@ ninja.data = [{
           window.open("https://github.com/a1inani", "_blank");
         },
       },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0003-0768-4065", "_blank");
+        },
+      },{
         id: 'social-rss',
         title: 'RSS Feed',
         section: 'Socials',
@@ -163,7 +170,7 @@ ninja.data = [{
         title: 'Work',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/Alinani_Simukanga_CV.pdf", "_blank");
+          window.open("https://unza.zm/staff/school-of-natural-and-applied-sciences/computing-and-informatics/alinani-simukanga", "_blank");
         },
       },{
         id: 'social-scholar',
